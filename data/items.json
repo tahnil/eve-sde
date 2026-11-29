@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "EVE Online SDE",
-    "itemCount": 27506,
+    "itemCount": 27515,
     "categoryCount": 37,
     "itemsWithZeroVolume": 979,
     "categories": {
@@ -16,7 +16,7 @@
       "Accessories": 77,
       "Personalization": 1943,
       "Ship": 430,
-      "SKINs": 7181,
+      "SKINs": 7190,
       "Material": 269,
       "Charge": 1017,
       "Skill": 513,
@@ -20314,6 +20314,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99273,
+      "name": "Avalanche Mabebu Exchange SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 88790,
       "name": "Avalanche Sponsored Security SKIN",
       "volume": 0.01,
@@ -21180,6 +21189,15 @@
     {
       "typeID": 63415,
       "name": "Badger Halcyon Dawn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99267,
+      "name": "Badger Mabebu Exchange SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -49294,15 +49312,6 @@
       "categoryName": "Special Edition Assets"
     },
     {
-      "typeID": 98168,
-      "name": "Conquest Salvager",
-      "volume": 5.0,
-      "groupID": 1122,
-      "groupName": "Salvager",
-      "categoryID": 7,
-      "categoryName": "Module"
-    },
-    {
       "typeID": 85405,
       "name": "Consensus Drift - Limited",
       "volume": 0.1,
@@ -53283,6 +53292,15 @@
     {
       "typeID": 46754,
       "name": "Crane Lodestrike SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99268,
+      "name": "Crane Mabebu Exchange SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -105850,6 +105868,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99266,
+      "name": "Impel Mabebu Exchange SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 53649,
       "name": "Impel Oasis of Faith SKIN",
       "volume": 0.01,
@@ -112989,6 +113016,15 @@
     {
       "typeID": 46750,
       "name": "Iteron Mark V Lodestrike SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99269,
+      "name": "Iteron Mark V Mabebu Exchange SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -153694,6 +153730,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99270,
+      "name": "Nereus Mabebu Exchange SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 91638,
       "name": "Nereus Media Miasma SKIN",
       "volume": 0.01,
@@ -171903,6 +171948,15 @@
     {
       "typeID": 46748,
       "name": "Prowler Lodestrike SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99271,
+      "name": "Prowler Mabebu Exchange SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -194824,6 +194878,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99265,
+      "name": "Sigil Mabebu Exchange SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 53647,
       "name": "Sigil Oasis of Faith SKIN",
       "volume": 0.01,
@@ -213677,6 +213740,15 @@
       "groupName": "Construction Component Blueprints",
       "categoryID": 9,
       "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98168,
+      "name": "Sver's Modified Salvager",
+      "volume": 5.0,
+      "groupID": 1122,
+      "groupName": "Salvager",
+      "categoryID": 7,
+      "categoryName": "Module"
     },
     {
       "typeID": 34562,
@@ -242850,6 +242922,15 @@
     {
       "typeID": 36421,
       "name": "Wreathe Justice SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99272,
+      "name": "Wreathe Mabebu Exchange SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
