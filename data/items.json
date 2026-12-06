@@ -105868,15 +105868,6 @@
       "categoryName": "SKINs"
     },
     {
-      "typeID": 99266,
-      "name": "Impel Mabebu Exchange SKIN",
-      "volume": 0.01,
-      "groupID": 1950,
-      "groupName": "Permanent SKIN",
-      "categoryID": 91,
-      "categoryName": "SKINs"
-    },
-    {
       "typeID": 53649,
       "name": "Impel Oasis of Faith SKIN",
       "volume": 0.01,
@@ -170346,6 +170337,15 @@
     {
       "typeID": 46745,
       "name": "Prorator Lodestrike SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99266,
+      "name": "Prorator Mabebu Exchange SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
