@@ -1,32 +1,32 @@
 {
   "metadata": {
     "source": "EVE Online SDE",
-    "itemCount": 27515,
+    "itemCount": 27673,
     "categoryCount": 37,
     "itemsWithZeroVolume": 979,
     "categories": {
-      "Module": 4021,
-      "Blueprint": 4212,
+      "Module": 4050,
+      "Blueprint": 4244,
       "Drone": 154,
-      "Special Edition Assets": 685,
+      "Special Edition Assets": 718,
       "Commodity": 2874,
       "Structure": 18,
       "Deployable": 45,
-      "Apparel": 999,
+      "Apparel": 1003,
       "Accessories": 77,
-      "Personalization": 1943,
+      "Personalization": 1947,
       "Ship": 430,
-      "SKINs": 7190,
+      "SKINs": 7218,
       "Material": 269,
       "Charge": 1017,
       "Skill": 513,
       "Decryptors": 44,
       "Asteroid": 476,
-      "Implant": 1308,
+      "Implant": 1335,
       "Starbase": 195,
       "Infrastructure Upgrades": 73,
       "Expert Systems": 38,
-      "Celestial": 226,
+      "Celestial": 227,
       "Fighter": 94,
       "Planetary Resources": 15,
       "Structure Module": 356,
@@ -6787,6 +6787,15 @@
       "categoryName": "Commodity"
     },
     {
+      "typeID": 99472,
+      "name": "9-5 Receipt of Work",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 37883,
       "name": "95th Interstellar Mindclash Championship Tickets",
       "volume": 0.01,
@@ -9685,6 +9694,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99237,
+      "name": "Akoman Aurora Universalis SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 95742,
       "name": "Akoman Blueprint",
       "volume": 0.01,
@@ -10029,6 +10047,15 @@
     {
       "typeID": 95656,
       "name": "Algos Navy Issue Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99243,
+      "name": "Algos Navy Issue Aurora Universalis SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -10448,6 +10475,15 @@
       "groupName": "Portrait Backgrounds",
       "categoryID": 30,
       "categoryName": "Apparel"
+    },
+    {
+      "typeID": 99453,
+      "name": "Alliance Tournament XXII Script",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 98523,
@@ -13760,6 +13796,15 @@
       "groupName": "Ship SKIN Design Element",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99461,
+      "name": "Anoikis UN Meeting Minutes",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 28848,
@@ -18973,6 +19018,15 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 99459,
+      "name": "Astrahus Snow Globe",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 56201,
       "name": "Astrahus Upwell Quantum Core",
       "volume": 500.0,
@@ -20989,7 +21043,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90699,
+      "typeID": 98258,
       "name": "BLTZN-05L Lowsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -22215,6 +22269,15 @@
     {
       "typeID": 72238,
       "name": "Basic 'Boost' Cerebral Accelerator",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98229,
+      "name": "Basic 'Brainfreeze' Cerebral Accelerator",
       "volume": 1.0,
       "groupID": 303,
       "groupName": "Booster",
@@ -28441,6 +28504,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99450,
+      "name": "Burnt-out Wheel Generator",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 599,
       "name": "Burst",
       "volume": 17100.0,
@@ -29161,7 +29233,7 @@
       "categoryName": "Special Edition Assets"
     },
     {
-      "typeID": 90698,
+      "typeID": 98257,
       "name": "CMT-05N Nullsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -29620,7 +29692,7 @@
       "categoryName": "Blueprint"
     },
     {
-      "typeID": 90697,
+      "typeID": 98256,
       "name": "CPD-10N Nullsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -29703,6 +29775,15 @@
     {
       "typeID": 91403,
       "name": "CSM 20 Electee Archive Script",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 99458,
+      "name": "CSM 21 Electee Archive Script",
       "volume": 1.0,
       "groupID": 1194,
       "groupName": "Special Edition Commodities",
@@ -31175,6 +31256,15 @@
       "groupName": "Shield Extender",
       "categoryID": 7,
       "categoryName": "Module"
+    },
+    {
+      "typeID": 31931,
+      "name": "Caldari Navy Large Shield Extender Blueprint",
+      "volume": 0.01,
+      "groupID": 118,
+      "groupName": "Shield Extender Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 23047,
@@ -40510,6 +40600,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99218,
+      "name": "Catalyst Navy Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 76289,
       "name": "Catalyst Navy Issue Heartsurge SKIN",
       "volume": 0.01,
@@ -42821,6 +42920,15 @@
       "groupName": "Permanent SKIN",
       "categoryID": 91,
       "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99457,
+      "name": "Cheevos Snack Bag",
+      "volume": 0.1,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 30759,
@@ -45458,6 +45566,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99214,
+      "name": "Coercer Navy Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 76293,
@@ -49852,6 +49969,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99241,
+      "name": "Corax Navy Issue Aurora Universalis SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 91860,
       "name": "Corax Navy Issue Blueprint",
       "volume": 0.01,
@@ -51382,6 +51508,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99216,
+      "name": "Cormorant Navy Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 76291,
       "name": "Cormorant Navy Issue Heartsurge SKIN",
       "volume": 0.01,
@@ -52885,6 +53020,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99228,
+      "name": "Covetor Frostline HazOps SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 43781,
       "name": "Covetor Gallente Industrial Livery SKIN",
       "volume": 0.01,
@@ -54188,6 +54332,15 @@
       "groupName": "Cyber Drones",
       "categoryID": 20,
       "categoryName": "Implant"
+    },
+    {
+      "typeID": 99463,
+      "name": "Crime Report Number 3V3R00K135",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 3361,
@@ -55603,6 +55756,24 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99263,
+      "name": "Cryo-Convergence - Limited",
+      "volume": 0.1,
+      "groupID": 4726,
+      "groupName": "Ship SKIN Design Element",
+      "categoryID": 2118,
+      "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99264,
+      "name": "Cryo-Convergence - Unlimited",
+      "volume": 0.1,
+      "groupID": 4726,
+      "groupName": "Ship SKIN Design Element",
+      "categoryID": 2118,
+      "categoryName": "Personalization"
+    },
+    {
       "typeID": 28972,
       "name": "Cryogenic Stasis Capsule",
       "volume": 25.0,
@@ -55612,7 +55783,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 91082,
+      "typeID": 98271,
       "name": "Cryograph Diffractor",
       "volume": 0.1,
       "groupID": 4972,
@@ -55621,7 +55792,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 91083,
+      "typeID": 98272,
       "name": "Cryograph Exactor",
       "volume": 0.1,
       "groupID": 4972,
@@ -55630,13 +55801,310 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 91084,
+      "typeID": 98273,
       "name": "Cryograph Resolver",
       "volume": 0.1,
       "groupID": 4972,
       "groupName": "Verity Cryo Tech",
       "categoryID": 17,
       "categoryName": "Commodity"
+    },
+    {
+      "typeID": 98722,
+      "name": "Cryonic 100MN Afterburner",
+      "volume": 5.0,
+      "groupID": 46,
+      "groupName": "Propulsion Module",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98768,
+      "name": "Cryonic 100MN Afterburner Blueprint",
+      "volume": 0.01,
+      "groupID": 126,
+      "groupName": "Propulsion Module Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98717,
+      "name": "Cryonic 10MN Afterburner",
+      "volume": 5.0,
+      "groupID": 46,
+      "groupName": "Propulsion Module",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98763,
+      "name": "Cryonic 10MN Afterburner Blueprint",
+      "volume": 0.01,
+      "groupID": 126,
+      "groupName": "Propulsion Module Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98839,
+      "name": "Cryonic Component",
+      "volume": 0.001,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 98720,
+      "name": "Cryonic Heavy Capacitor Booster",
+      "volume": 20.0,
+      "groupID": 76,
+      "groupName": "Capacitor Booster",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98766,
+      "name": "Cryonic Heavy Capacitor Booster Blueprint",
+      "volume": 0.01,
+      "groupID": 156,
+      "groupName": "Capacitor Booster Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98718,
+      "name": "Cryonic Large Armor Repairer",
+      "volume": 50.0,
+      "groupID": 62,
+      "groupName": "Armor Repair Unit",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98764,
+      "name": "Cryonic Large Armor Repairer Blueprint",
+      "volume": 0.01,
+      "groupID": 142,
+      "groupName": "Armor Repair Unit Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98715,
+      "name": "Cryonic Large Shield Booster",
+      "volume": 25.0,
+      "groupID": 40,
+      "groupName": "Shield Booster",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98761,
+      "name": "Cryonic Large Shield Booster Blueprint",
+      "volume": 0.01,
+      "groupID": 120,
+      "groupName": "Shield Booster Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98713,
+      "name": "Cryonic Medium Armor Repairer",
+      "volume": 10.0,
+      "groupID": 62,
+      "groupName": "Armor Repair Unit",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98759,
+      "name": "Cryonic Medium Armor Repairer Blueprint",
+      "volume": 0.01,
+      "groupID": 142,
+      "groupName": "Armor Repair Unit Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98716,
+      "name": "Cryonic Medium Capacitor Booster",
+      "volume": 10.0,
+      "groupID": 76,
+      "groupName": "Capacitor Booster",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98762,
+      "name": "Cryonic Medium Capacitor Booster Blueprint",
+      "volume": 0.01,
+      "groupID": 156,
+      "groupName": "Capacitor Booster Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98714,
+      "name": "Cryonic Medium Shield Booster",
+      "volume": 10.0,
+      "groupID": 40,
+      "groupName": "Shield Booster",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98760,
+      "name": "Cryonic Medium Shield Booster Blueprint",
+      "volume": 0.01,
+      "groupID": 120,
+      "groupName": "Shield Booster Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98711,
+      "name": "Cryonic Missile Guidance Computer",
+      "volume": 5.0,
+      "groupID": 1396,
+      "groupName": "Missile Guidance Computer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98757,
+      "name": "Cryonic Missile Guidance Computer Blueprint",
+      "volume": 0.01,
+      "groupID": 1399,
+      "groupName": "Missile Guidance Computer Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98721,
+      "name": "Cryonic Sensor Booster",
+      "volume": 5.0,
+      "groupID": 212,
+      "groupName": "Sensor Booster",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98767,
+      "name": "Cryonic Sensor Booster Blueprint",
+      "volume": 0.01,
+      "groupID": 223,
+      "groupName": "Sensor Booster Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98712,
+      "name": "Cryonic Stasis Webifier",
+      "volume": 5.0,
+      "groupID": 65,
+      "groupName": "Stasis Web",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98758,
+      "name": "Cryonic Stasis Webifier Blueprint",
+      "volume": 0.01,
+      "groupID": 145,
+      "groupName": "Stasis Web Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98709,
+      "name": "Cryonic Target Painter",
+      "volume": 5.0,
+      "groupID": 379,
+      "groupName": "Target Painter",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98755,
+      "name": "Cryonic Target Painter Blueprint",
+      "volume": 0.01,
+      "groupID": 504,
+      "groupName": "Target Painter Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98708,
+      "name": "Cryonic Thermal Armor Hardener",
+      "volume": 5.0,
+      "groupID": 328,
+      "groupName": "Armor Hardener",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98754,
+      "name": "Cryonic Thermal Armor Hardener Blueprint",
+      "volume": 0.01,
+      "groupID": 348,
+      "groupName": "Armor Hardener Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98707,
+      "name": "Cryonic Thermal Shield Hardener",
+      "volume": 5.0,
+      "groupID": 77,
+      "groupName": "Shield Hardener",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98753,
+      "name": "Cryonic Thermal Shield Hardener Blueprint",
+      "volume": 0.01,
+      "groupID": 157,
+      "groupName": "Shield Hardener Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98710,
+      "name": "Cryonic Tracking Computer",
+      "volume": 5.0,
+      "groupID": 213,
+      "groupName": "Tracking Computer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98756,
+      "name": "Cryonic Tracking Computer Blueprint",
+      "volume": 0.01,
+      "groupID": 224,
+      "groupName": "Tracking Computer Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98719,
+      "name": "Cryonic X-Large Shield Booster",
+      "volume": 50.0,
+      "groupID": 40,
+      "groupName": "Shield Booster",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98765,
+      "name": "Cryonic X-Large Shield Booster Blueprint",
+      "volume": 0.01,
+      "groupID": 120,
+      "groupName": "Shield Booster Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 2367,
@@ -55666,7 +56134,7 @@
       "categoryName": "Personalization"
     },
     {
-      "typeID": 91019,
+      "typeID": 98274,
       "name": "Cryostatic Estimator",
       "volume": 0.1,
       "groupID": 4972,
@@ -55675,7 +56143,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 91021,
+      "typeID": 98276,
       "name": "Cryostatic Nullifier",
       "volume": 0.1,
       "groupID": 4972,
@@ -55684,7 +56152,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 91020,
+      "typeID": 98275,
       "name": "Cryostatic Suppressor",
       "volume": 0.1,
       "groupID": 4972,
@@ -55693,7 +56161,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90894,
+      "typeID": 98277,
       "name": "Cryostorm Clarifier",
       "volume": 0.1,
       "groupID": 4972,
@@ -55702,7 +56170,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90895,
+      "typeID": 98278,
       "name": "Cryostorm Mapper",
       "volume": 0.1,
       "groupID": 4972,
@@ -55711,7 +56179,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90896,
+      "typeID": 98279,
       "name": "Cryostorm Reconciler",
       "volume": 0.1,
       "groupID": 4972,
@@ -57394,7 +57862,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90705,
+      "typeID": 98264,
       "name": "DNCR-05H Highsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -57403,7 +57871,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90704,
+      "typeID": 98263,
       "name": "DNNR-01L Lowsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -57412,7 +57880,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90703,
+      "typeID": 98262,
       "name": "DSHR-01H Highsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -59525,6 +59993,15 @@
       "groupName": "Dark Ochre",
       "categoryID": 25,
       "categoryName": "Asteroid"
+    },
+    {
+      "typeID": 99295,
+      "name": "DarkCity Interference",
+      "volume": 20.0,
+      "groupID": 4055,
+      "groupName": "Invisible Beacon",
+      "categoryID": 2,
+      "categoryName": "Celestial"
     },
     {
       "typeID": 85773,
@@ -65253,6 +65730,15 @@
     {
       "typeID": 95653,
       "name": "Dragoon Navy Issue Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99239,
+      "name": "Dragoon Navy Issue Aurora Universalis SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -72379,6 +72865,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99232,
+      "name": "Endurance Frostline HazOps SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 43777,
       "name": "Endurance Gallente Industrial Livery SKIN",
       "volume": 0.01,
@@ -77257,6 +77752,15 @@
       "categoryName": "Special Edition Assets"
     },
     {
+      "typeID": 98231,
+      "name": "Extended 'Brainfreeze' Cerebral Accelerator",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
       "typeID": 97749,
       "name": "Extended Conquest Glamourex Booster",
       "volume": 1.0,
@@ -79496,6 +80000,15 @@
       "groupName": "Drone Tracking Modules",
       "categoryID": 7,
       "categoryName": "Module"
+    },
+    {
+      "typeID": 31943,
+      "name": "Federation Navy Omnidirectional Tracking Link Blueprint",
+      "volume": 0.01,
+      "groupID": 408,
+      "groupName": "Drone Upgrade Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 22995,
@@ -82999,6 +83512,15 @@
       "categoryName": "Special Edition Assets"
     },
     {
+      "typeID": 99328,
+      "name": "Frozen Chaos Background",
+      "volume": 0.1,
+      "groupID": 5082,
+      "groupName": "Portrait Backgrounds",
+      "categoryID": 30,
+      "categoryName": "Apparel"
+    },
+    {
       "typeID": 47048,
       "name": "Frozen Droplet of Blood",
       "volume": 3.0,
@@ -84428,6 +84950,15 @@
       "groupName": "Permanent SKIN",
       "categoryID": 91,
       "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99455,
+      "name": "Gallente ‘First!’ Pendant",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 17143,
@@ -95959,6 +96490,15 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 99449,
+      "name": "Harbinger Candle",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 42778,
       "name": "Harbinger Cold Iron SKIN",
       "volume": 0.01,
@@ -101755,6 +102295,15 @@
       "categoryName": "Commodity"
     },
     {
+      "typeID": 99471,
+      "name": "Holoreel: The Podfather",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 32289,
       "name": "Holoreel: Wanted for Love",
       "volume": 1.0,
@@ -102702,6 +103251,15 @@
     {
       "typeID": 84087,
       "name": "Hulk Equinox Era SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99235,
+      "name": "Hulk Frostline HazOps SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -104995,7 +105553,7 @@
       "categoryName": "Planetary Industry"
     },
     {
-      "typeID": 90736,
+      "typeID": 98280,
       "name": "Ice Storm Filaments Crate",
       "volume": 1.0,
       "groupID": 1194,
@@ -114409,6 +114967,60 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 98726,
+      "name": "Kattar's Modified Large Cryonic Synchronizer",
+      "volume": 5.0,
+      "groupID": 5140,
+      "groupName": "Rig Synchronizer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98752,
+      "name": "Kattar's Modified Large Cryonic Synchronizer Blueprint",
+      "volume": 0.01,
+      "groupID": 787,
+      "groupName": "Rig Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98725,
+      "name": "Kattar's Modified Medium Cryonic Synchronizer",
+      "volume": 5.0,
+      "groupID": 5140,
+      "groupName": "Rig Synchronizer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98751,
+      "name": "Kattar's Modified Medium Cryonic Synchronizer Blueprint",
+      "volume": 0.01,
+      "groupID": 787,
+      "groupName": "Rig Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98831,
+      "name": "Kattar’s Modified Tracking Disruptor",
+      "volume": 5.0,
+      "groupID": 291,
+      "groupName": "Weapon Disruptor",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99058,
+      "name": "Kattar’s Modified Tracking Disruptor Blueprint",
+      "volume": 0.01,
+      "groupID": 343,
+      "groupName": "Weapon Disruptor Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
       "typeID": 40729,
       "name": "Kazue's Caiman",
       "volume": 16250000.0,
@@ -117217,6 +117829,15 @@
       "categoryName": "Asteroid"
     },
     {
+      "typeID": 99327,
+      "name": "LAD Foundry Background",
+      "volume": 0.1,
+      "groupID": 5082,
+      "groupName": "Portrait Backgrounds",
+      "categoryID": 30,
+      "categoryName": "Apparel"
+    },
+    {
       "typeID": 5299,
       "name": "LFT Enduring Sensor Dampener",
       "volume": 5.0,
@@ -119150,6 +119771,24 @@
       "groupName": "Miscellaneous",
       "categoryID": 17,
       "categoryName": "Commodity"
+    },
+    {
+      "typeID": 98724,
+      "name": "Large Cryonic Synchronizer",
+      "volume": 5.0,
+      "groupID": 5140,
+      "groupName": "Rig Synchronizer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98750,
+      "name": "Large Cryonic Synchronizer Blueprint",
+      "volume": 0.01,
+      "groupID": 787,
+      "groupName": "Rig Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 96564,
@@ -126613,6 +127252,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99469,
+      "name": "Low-Sectron Action Figure",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 33953,
       "name": "Low-grade Amulet Alpha",
       "volume": 1.0,
@@ -128766,6 +129414,15 @@
     {
       "typeID": 84086,
       "name": "Mackinaw Equinox Era SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99234,
+      "name": "Mackinaw Frostline HazOps SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -134182,6 +134839,24 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 98723,
+      "name": "Medium Cryonic Synchronizer",
+      "volume": 5.0,
+      "groupID": 5140,
+      "groupName": "Rig Synchronizer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98749,
+      "name": "Medium Cryonic Synchronizer Blueprint",
+      "volume": 0.01,
+      "groupID": 787,
+      "groupName": "Rig Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
       "typeID": 96559,
       "name": "Medium Dark Blood Synchronizer",
       "volume": 5.0,
@@ -138961,6 +139636,15 @@
       "categoryName": "Material"
     },
     {
+      "typeID": 99475,
+      "name": "Melted Cargo Container",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 30259,
       "name": "Melted Nanoribbons",
       "volume": 0.01,
@@ -142728,6 +143412,15 @@
       "volume": 0.1,
       "groupID": 1089,
       "groupName": "Tops",
+      "categoryID": 30,
+      "categoryName": "Apparel"
+    },
+    {
+      "typeID": 98769,
+      "name": "Men's Yoiul Kattar Breather",
+      "volume": 0.1,
+      "groupID": 4057,
+      "groupName": "Masks",
       "categoryID": 30,
       "categoryName": "Apparel"
     },
@@ -152029,6 +152722,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99240,
+      "name": "Naga Navy Issue Aurora Universalis SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 95635,
       "name": "Naga Navy Issue Blueprint",
       "volume": 0.01,
@@ -152045,6 +152747,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99215,
+      "name": "Naga Navy Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 97777,
@@ -157330,7 +158041,7 @@
       "categoryName": "Module"
     },
     {
-      "typeID": 91085,
+      "typeID": 98290,
       "name": "ORE Faded Cache",
       "volume": 1.0,
       "groupID": 1194,
@@ -157348,7 +158059,7 @@
       "categoryName": "Skill"
     },
     {
-      "typeID": 91087,
+      "typeID": 98292,
       "name": "ORE Fresh Cache",
       "volume": 1.0,
       "groupID": 1194,
@@ -157357,7 +158068,7 @@
       "categoryName": "Special Edition Assets"
     },
     {
-      "typeID": 91086,
+      "typeID": 98291,
       "name": "ORE Friable Cache",
       "volume": 1.0,
       "groupID": 1194,
@@ -157375,7 +158086,7 @@
       "categoryName": "Module"
     },
     {
-      "typeID": 90741,
+      "typeID": 98283,
       "name": "ORE Green Salvage Package",
       "volume": 1.0,
       "groupID": 1194,
@@ -157429,7 +158140,7 @@
       "categoryName": "Implant"
     },
     {
-      "typeID": 90743,
+      "typeID": 98285,
       "name": "ORE Red Salvage Package",
       "volume": 1.0,
       "groupID": 1194,
@@ -157465,7 +158176,7 @@
       "categoryName": "Module"
     },
     {
-      "typeID": 90742,
+      "typeID": 98284,
       "name": "ORE White Salvage Package",
       "volume": 1.0,
       "groupID": 1194,
@@ -159706,6 +160417,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99454,
+      "name": "One Star Raider Review",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 11989,
       "name": "Oneiros",
       "volume": 113000.0,
@@ -160624,6 +161344,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99238,
+      "name": "Oracle Navy Issue Aurora Universalis SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 95634,
       "name": "Oracle Navy Issue Blueprint",
       "volume": 0.01,
@@ -160640,6 +161369,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99213,
+      "name": "Oracle Navy Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 98650,
@@ -161058,6 +161796,15 @@
     {
       "typeID": 84079,
       "name": "Orca Equinox Era SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99229,
+      "name": "Orca Frostline HazOps SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -162469,7 +163216,7 @@
       "categoryName": "Blueprint"
     },
     {
-      "typeID": 90702,
+      "typeID": 98261,
       "name": "PRNCR-10H Highsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -163711,7 +164458,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90744,
+      "typeID": 98286,
       "name": "Peculiar Icebound Salvage",
       "volume": 1.0,
       "groupID": 1194,
@@ -163988,6 +164735,15 @@
       "groupName": "Promotional Expert Systems",
       "categoryID": 2100,
       "categoryName": "Expert Systems"
+    },
+    {
+      "typeID": 99231,
+      "name": "Perseverance Frostline HazOps SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 33149,
@@ -167347,6 +168103,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99236,
+      "name": "Porpoise Frostline HazOps SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 57740,
       "name": "Porpoise GalNet StreamCast Unit SKIN",
       "volume": 0.01,
@@ -167552,6 +168317,15 @@
       "groupName": "Special Edition Commodities",
       "categoryID": 63,
       "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 98230,
+      "name": "Potent 'Brainfreeze' Cerebral Accelerator",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
     },
     {
       "typeID": 97748,
@@ -168331,6 +169105,15 @@
       "typeID": 33219,
       "name": "Premier ticket for: The last G campaign",
       "volume": 0.01,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 99473,
+      "name": "Premier’s Escape Capsule",
+      "volume": 1.0,
       "groupID": 1194,
       "groupName": "Special Edition Commodities",
       "categoryID": 63,
@@ -169122,6 +169905,15 @@
     {
       "typeID": 84076,
       "name": "Procurer Equinox Era SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99226,
+      "name": "Procurer Frostline HazOps SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -174079,7 +174871,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90701,
+      "typeID": 98260,
       "name": "RDLF-10L Lowsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -175465,7 +176257,7 @@
       "categoryName": "SKINs"
     },
     {
-      "typeID": 90745,
+      "typeID": 98287,
       "name": "Rare Icebound Salvage",
       "volume": 1.0,
       "groupID": 1194,
@@ -177904,6 +178696,15 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 99460,
+      "name": "Rejected Anoikis War Names",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 44211,
       "name": "Rejected Ship Replacement Program Request",
       "volume": 3.0,
@@ -179533,6 +180334,15 @@
       "categoryName": "Module"
     },
     {
+      "typeID": 31933,
+      "name": "Republic Fleet Large Shield Extender Blueprint",
+      "volume": 0.01,
+      "groupID": 118,
+      "groupName": "Shield Extender Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
       "typeID": 17491,
       "name": "Republic Fleet Light Missile Launcher",
       "volume": 5.0,
@@ -180053,6 +180863,15 @@
       "groupName": "Target Painter",
       "categoryID": 7,
       "categoryName": "Module"
+    },
+    {
+      "typeID": 31945,
+      "name": "Republic Fleet Target Painter Blueprint",
+      "volume": 0.01,
+      "groupID": 504,
+      "groupName": "Target Painter Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 15713,
@@ -181234,6 +182053,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99227,
+      "name": "Retriever Frostline HazOps SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 43780,
       "name": "Retriever Gallente Industrial Livery SKIN",
       "volume": 0.01,
@@ -181934,6 +182762,15 @@
       "groupName": "Permanent SKIN",
       "categoryID": 91,
       "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99448,
+      "name": "Revised Exordium Safety Guidelines",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 28844,
@@ -183736,6 +184573,15 @@
       "categoryName": "SKINs"
     },
     {
+      "typeID": 99230,
+      "name": "Rorqual Frostline HazOps SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 43787,
       "name": "Rorqual Gallente Industrial Livery SKIN",
       "volume": 0.01,
@@ -184049,6 +184895,15 @@
       "groupName": "90-Day SKIN",
       "categoryID": 91,
       "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99456,
+      "name": "Rorqual Supply Key",
+      "volume": 0.01,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 87838,
@@ -186407,6 +187262,15 @@
       "groupName": "Criminal Tags",
       "categoryID": 17,
       "categoryName": "Commodity"
+    },
+    {
+      "typeID": 98869,
+      "name": "Sansha Ship Blueprint Crate",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 12548,
@@ -193906,6 +194770,15 @@
       "categoryName": "Commodity"
     },
     {
+      "typeID": 99467,
+      "name": "Shattered Model Piece",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 33539,
       "name": "Shattered Villard Wheel",
       "volume": 0.1,
@@ -196140,6 +197013,15 @@
     {
       "typeID": 84085,
       "name": "Skiff Equinox Era SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99233,
+      "name": "Skiff Frostline HazOps SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -202868,6 +203750,15 @@
       "groupName": "Festival Charges",
       "categoryID": 8,
       "categoryName": "Charge"
+    },
+    {
+      "typeID": 99465,
+      "name": "Span's Spring Trap",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     },
     {
       "typeID": 21588,
@@ -212419,6 +213310,15 @@
       "categoryName": "Material"
     },
     {
+      "typeID": 99466,
+      "name": "Strontium Resupply Container",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 36957,
       "name": "Structure Acceleration Coils",
       "volume": 3000.0,
@@ -215776,6 +216676,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99242,
+      "name": "Talos Navy Issue Aurora Universalis SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 95636,
       "name": "Talos Navy Issue Blueprint",
       "volume": 0.01,
@@ -215792,6 +216701,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99217,
+      "name": "Talos Navy Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 97788,
@@ -216048,6 +216966,15 @@
     {
       "typeID": 95650,
       "name": "Talwar Fleet Issue Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
+      "typeID": 99245,
+      "name": "Talwar Fleet Issue Aurora Universalis SKIN",
       "volume": 0.01,
       "groupID": 1950,
       "groupName": "Permanent SKIN",
@@ -220510,6 +221437,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99220,
+      "name": "Thrasher Fleet Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 76284,
       "name": "Thrasher Fleet Issue Heartsurge SKIN",
       "volume": 0.01,
@@ -221599,6 +222535,24 @@
       "categoryName": "Commodity"
     },
     {
+      "typeID": 99468,
+      "name": "Tome of Capital Conjuring",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 99470,
+      "name": "Tome of Little Things",
+      "volume": 0.1,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 25372,
       "name": "Tomi Hakiro's Insignia",
       "volume": 0.1,
@@ -222184,6 +223138,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99244,
+      "name": "Tornado Fleet Issue Aurora Universalis SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 95637,
       "name": "Tornado Fleet Issue Blueprint",
       "volume": 0.01,
@@ -222200,6 +223163,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99219,
+      "name": "Tornado Fleet Issue Frost Thorn SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 97782,
@@ -224263,6 +225235,24 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99261,
+      "name": "True Chaos - Limited",
+      "volume": 0.1,
+      "groupID": 4726,
+      "groupName": "Ship SKIN Design Element",
+      "categoryID": 2118,
+      "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99262,
+      "name": "True Chaos - Unlimited",
+      "volume": 0.1,
+      "groupID": 4726,
+      "groupName": "Ship SKIN Design Element",
+      "categoryID": 2118,
+      "categoryName": "Personalization"
+    },
+    {
       "typeID": 43695,
       "name": "True Creations Strong Box",
       "volume": 0.1,
@@ -224272,6 +225262,15 @@
       "categoryName": "Commodity"
     },
     {
+      "typeID": 98840,
+      "name": "True Cryonic Component",
+      "volume": 0.001,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 85781,
       "name": "True Krystallos Gloss - Limited",
       "volume": 0.1,
@@ -224279,6 +225278,24 @@
       "groupName": "Ship SKIN Design Element",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 98816,
+      "name": "True Sansha 100MN Afterburner",
+      "volume": 5.0,
+      "groupID": 46,
+      "groupName": "Propulsion Module",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99056,
+      "name": "True Sansha 100MN Afterburner Blueprint",
+      "volume": 0.01,
+      "groupID": 126,
+      "groupName": "Propulsion Module Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 85032,
@@ -224893,6 +225910,24 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 98828,
+      "name": "True Sansha Large Shield Extender",
+      "volume": 20.0,
+      "groupID": 38,
+      "groupName": "Shield Extender",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99053,
+      "name": "True Sansha Large Shield Extender Blueprint",
+      "volume": 0.01,
+      "groupID": 118,
+      "groupName": "Shield Extender Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
       "typeID": 22565,
       "name": "True Sansha Light Missile Launcher",
       "volume": 5.0,
@@ -224983,6 +226018,24 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 98827,
+      "name": "True Sansha Medium Shield Extender",
+      "volume": 10.0,
+      "groupID": 38,
+      "groupName": "Shield Extender",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99052,
+      "name": "True Sansha Medium Shield Extender Blueprint",
+      "volume": 0.01,
+      "groupID": 118,
+      "groupName": "Shield Extender Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
       "typeID": 13831,
       "name": "True Sansha Mega Beam Laser",
       "volume": 20.0,
@@ -225026,6 +226079,42 @@
       "groupName": "Energized Armor Membrane",
       "categoryID": 7,
       "categoryName": "Module"
+    },
+    {
+      "typeID": 98823,
+      "name": "True Sansha Multispectrum Shield Hardener",
+      "volume": 5.0,
+      "groupID": 77,
+      "groupName": "Shield Hardener",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99057,
+      "name": "True Sansha Multispectrum Shield Hardener Blueprint",
+      "volume": 0.01,
+      "groupID": 157,
+      "groupName": "Shield Hardener Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
+      "typeID": 98825,
+      "name": "True Sansha Overdrive Injector",
+      "volume": 5.0,
+      "groupID": 764,
+      "groupName": "Overdrive Injector System",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99054,
+      "name": "True Sansha Overdrive Injector Blueprint",
+      "volume": 0.01,
+      "groupID": 158,
+      "groupName": "Hull Mods Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 17259,
@@ -225096,6 +226185,15 @@
       "volume": 10.0,
       "groupID": 511,
       "groupName": "Missile Launcher Rapid Light",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 98817,
+      "name": "True Sansha Reactive Shield Hardener",
+      "volume": 25.0,
+      "groupID": 5272,
+      "groupName": "Reactive Shield Hardener",
       "categoryID": 7,
       "categoryName": "Module"
     },
@@ -225226,6 +226324,24 @@
       "categoryName": "Blueprint"
     },
     {
+      "typeID": 98826,
+      "name": "True Sansha Small Shield Extender",
+      "volume": 5.0,
+      "groupID": 38,
+      "groupName": "Shield Extender",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99051,
+      "name": "True Sansha Small Shield Extender Blueprint",
+      "volume": 0.01,
+      "groupID": 118,
+      "groupName": "Shield Extender Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
+    },
+    {
       "typeID": 14268,
       "name": "True Sansha Stasis Webifier",
       "volume": 5.0,
@@ -225278,6 +226394,24 @@
       "groupName": "Missile Launcher Torpedo",
       "categoryID": 7,
       "categoryName": "Module"
+    },
+    {
+      "typeID": 98824,
+      "name": "True Sansha Tracking Enhancer",
+      "volume": 5.0,
+      "groupID": 211,
+      "groupName": "Tracking Enhancer",
+      "categoryID": 7,
+      "categoryName": "Module"
+    },
+    {
+      "typeID": 99055,
+      "name": "True Sansha Tracking Enhancer Blueprint",
+      "volume": 0.01,
+      "groupID": 344,
+      "groupName": "Tracking Enhancer Blueprint",
+      "categoryID": 9,
+      "categoryName": "Blueprint"
     },
     {
       "typeID": 37612,
@@ -227359,6 +228493,15 @@
       "categoryName": "Special Edition Assets"
     },
     {
+      "typeID": 99474,
+      "name": "Unclaimed Tea",
+      "volume": 0.1,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 46367,
       "name": "Uncommon Moon Mining Crystal Type A I",
       "volume": 6.0,
@@ -229186,7 +230329,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90746,
+      "typeID": 98288,
       "name": "Unusual Icebound Salvage",
       "volume": 1.0,
       "groupID": 1194,
@@ -230473,7 +231616,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 90700,
+      "typeID": 98259,
       "name": "VXN-01N Nullsec Ice Storm Filament",
       "volume": 0.1,
       "groupID": 4041,
@@ -233056,7 +234199,7 @@
       "categoryName": "Commodity"
     },
     {
-      "typeID": 91204,
+      "typeID": 98289,
       "name": "Verity Tech Crate",
       "volume": 1.0,
       "groupID": 1194,
@@ -237302,6 +238445,222 @@
       "groupName": "Permanent SKIN",
       "categoryID": 91,
       "categoryName": "SKINs"
+    },
+    {
+      "typeID": 98244,
+      "name": "Wightstorm Cetana Booster I",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98245,
+      "name": "Wightstorm Cetana Booster II",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98246,
+      "name": "Wightstorm Cetana Booster III",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98247,
+      "name": "Wightstorm Cetana Booster IV",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98252,
+      "name": "Wightstorm Manasikara Booster I",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98253,
+      "name": "Wightstorm Manasikara Booster II",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98254,
+      "name": "Wightstorm Manasikara Booster III",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98255,
+      "name": "Wightstorm Manasikara Booster IV",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98236,
+      "name": "Wightstorm Nirvana Booster I",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98237,
+      "name": "Wightstorm Nirvana Booster II",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98238,
+      "name": "Wightstorm Nirvana Booster III",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98239,
+      "name": "Wightstorm Nirvana Booster IV",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98240,
+      "name": "Wightstorm Rapture Booster I",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98241,
+      "name": "Wightstorm Rapture Booster II",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98242,
+      "name": "Wightstorm Rapture Booster III",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98243,
+      "name": "Wightstorm Rapture Booster IV",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98232,
+      "name": "Wightstorm Sunyata Booster I",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98233,
+      "name": "Wightstorm Sunyata Booster II",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98234,
+      "name": "Wightstorm Sunyata Booster III",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98235,
+      "name": "Wightstorm Sunyata Booster IV",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98248,
+      "name": "Wightstorm Vitarka Booster I",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98249,
+      "name": "Wightstorm Vitarka Booster II",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98250,
+      "name": "Wightstorm Vitarka Booster III",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
+    },
+    {
+      "typeID": 98251,
+      "name": "Wightstorm Vitarka Booster IV",
+      "volume": 1.0,
+      "groupID": 303,
+      "groupName": "Booster",
+      "categoryID": 20,
+      "categoryName": "Implant"
     },
     {
       "typeID": 87841,
@@ -242506,6 +243865,15 @@
       "categoryName": "Apparel"
     },
     {
+      "typeID": 98770,
+      "name": "Women's Yoiul Kattar Breather",
+      "volume": 0.1,
+      "groupID": 4057,
+      "groupName": "Masks",
+      "categoryID": 30,
+      "categoryName": "Apparel"
+    },
+    {
       "typeID": 57079,
       "name": "Women's Yoiul Stormchasers Cap",
       "volume": 0.1,
@@ -244468,6 +245836,24 @@
       "categoryName": "Special Edition Assets"
     },
     {
+      "typeID": 98281,
+      "name": "Yoiul Festival Booster Crate",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 98282,
+      "name": "Yoiul Festival Brainfreeze Crate",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
       "typeID": 80240,
       "name": "Yoiul Festival Celebration Crate",
       "volume": 4.0,
@@ -244488,6 +245874,24 @@
     {
       "typeID": 46825,
       "name": "Yoiul Festival Fireworks Package",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 98874,
+      "name": "Yoiul Festival Nanocoating Crate",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 98875,
+      "name": "Yoiul Festival Pattern Crate",
       "volume": 1.0,
       "groupID": 1194,
       "groupName": "Special Edition Commodities",
@@ -244561,6 +245965,15 @@
       "typeID": 47062,
       "name": "Yoiul Festival YC120 Coin (Minmatar)",
       "volume": 3.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 98870,
+      "name": "Yoiul Kattar Mask Crate",
+      "volume": 1.0,
       "groupID": 1194,
       "groupName": "Special Edition Commodities",
       "categoryID": 63,
@@ -247679,6 +249092,15 @@
       "groupName": "Command Burst",
       "categoryID": 7,
       "categoryName": "Module"
+    },
+    {
+      "typeID": 99452,
+      "name": "“Remember the Dalamo” Commemorative Tapestry",
+      "volume": 1.0,
+      "groupID": 1194,
+      "groupName": "Special Edition Commodities",
+      "categoryID": 63,
+      "categoryName": "Special Edition Assets"
     }
   ]
 }
