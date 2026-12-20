@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "EVE Online SDE",
-    "itemCount": 27673,
+    "itemCount": 27677,
     "categoryCount": 37,
     "itemsWithZeroVolume": 979,
     "categories": {
@@ -16,7 +16,7 @@
       "Accessories": 77,
       "Personalization": 1947,
       "Ship": 430,
-      "SKINs": 7218,
+      "SKINs": 7222,
       "Material": 269,
       "Charge": 1017,
       "Skill": 513,
@@ -13591,24 +13591,6 @@
       "categoryName": "Blueprint"
     },
     {
-      "typeID": 85148,
-      "name": "Annointed Dead Pattern - Limited",
-      "volume": 0.1,
-      "groupID": 4726,
-      "groupName": "Ship SKIN Design Element",
-      "categoryID": 2118,
-      "categoryName": "Personalization"
-    },
-    {
-      "typeID": 85149,
-      "name": "Annointed Dead Pattern - Unlimited",
-      "volume": 0.1,
-      "groupID": 4726,
-      "groupName": "Ship SKIN Design Element",
-      "categoryID": 2118,
-      "categoryName": "Personalization"
-    },
-    {
       "typeID": 7625,
       "name": "Anode Electron Particle Cannon I",
       "volume": 10.0,
@@ -13805,6 +13787,24 @@
       "groupName": "Special Edition Commodities",
       "categoryID": 63,
       "categoryName": "Special Edition Assets"
+    },
+    {
+      "typeID": 85148,
+      "name": "Anointed Dead - Limited",
+      "volume": 0.1,
+      "groupID": 4726,
+      "groupName": "Ship SKIN Design Element",
+      "categoryID": 2118,
+      "categoryName": "Personalization"
+    },
+    {
+      "typeID": 85149,
+      "name": "Anointed Dead - Unlimited",
+      "volume": 0.1,
+      "groupID": 4726,
+      "groupName": "Ship SKIN Design Element",
+      "categoryID": 2118,
+      "categoryName": "Personalization"
     },
     {
       "typeID": 28848,
@@ -20339,6 +20339,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99637,
+      "name": "Avalanche Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 81054,
@@ -27533,7 +27542,7 @@
     },
     {
       "typeID": 85147,
-      "name": "Brutal Splatter Pattern - Limited",
+      "name": "Brutal Splatter - Limited",
       "volume": 0.1,
       "groupID": 4726,
       "groupName": "Ship SKIN Design Element",
@@ -61937,6 +61946,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99636,
+      "name": "Deluge Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 81048,
@@ -204238,6 +204256,15 @@
       "categoryName": "Personalization"
     },
     {
+      "typeID": 99634,
+      "name": "Squall Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
+    },
+    {
       "typeID": 81043,
       "name": "Squall Blueprint",
       "volume": 0.01,
@@ -223469,6 +223496,15 @@
       "groupName": "Ship Emblems",
       "categoryID": 2118,
       "categoryName": "Personalization"
+    },
+    {
+      "typeID": 99635,
+      "name": "Torrent Arkombine Arisen SKIN",
+      "volume": 0.01,
+      "groupID": 1950,
+      "groupName": "Permanent SKIN",
+      "categoryID": 91,
+      "categoryName": "SKINs"
     },
     {
       "typeID": 81049,
